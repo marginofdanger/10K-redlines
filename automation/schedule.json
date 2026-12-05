@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-04T02:24Z",
+ "checked": "2026-12-05T01:56Z",
  "companies": {
   "META": {
    "fye_month": 12,
@@ -274,6 +274,13 @@
    "filings": [
     {
      "form": "10-Q",
+     "label": "fy2027q3",
+     "period": "2026-10-31",
+     "filed": "2026-12-04",
+     "index": "https://www.sec.gov/Archives/edgar/data/1393052/000139305226000050/0001393052-26-000050-index.htm"
+    },
+    {
+     "form": "10-Q",
      "label": "fy2027q2",
      "period": "2026-07-31",
      "filed": "2026-08-27",
@@ -320,20 +327,13 @@
      "period": "2025-01-31",
      "filed": "2025-03-24",
      "index": "https://www.sec.gov/Archives/edgar/data/1393052/000139305225000022/0001393052-25-000022-index.htm"
-    },
-    {
-     "form": "10-Q",
-     "label": "fy2025q3",
-     "period": "2024-10-31",
-     "filed": "2024-12-09",
-     "index": "https://www.sec.gov/Archives/edgar/data/1393052/000139305224000075/0001393052-24-000075-index.htm"
     }
    ],
    "next": {
-    "form": "10-Q",
-    "label": "fy2027q3",
-    "period": "2026-10-31",
-    "expected": "2026-11-20"
+    "form": "10-K",
+    "label": "fy2027",
+    "period": "2027-01-31",
+    "expected": "2027-03-19"
    }
   },
   "AVGO": {
