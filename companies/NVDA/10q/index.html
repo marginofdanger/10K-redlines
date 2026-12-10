@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NVDA 10-Q Quarterly Scanner | FY2024Q3&ndash;FY2027Q2</title>
+<title>NVDA 10-Q Quarterly Scanner | FY2024Q3&ndash;FY2027Q3</title>
 <style>
 :root {
   --bg: #ffffff;
@@ -213,7 +213,7 @@ a:hover { text-decoration: underline; }
 <nav class="sidebar">
   <div class="sidebar-header">
     <h1>NVDA 10-Q SCANNER</h1>
-    <div class="sub">FY2024 Q3 &ndash; FY2027 Q2 | SEC EDGAR</div>
+    <div class="sub">FY2024 Q3 &ndash; FY2027 Q3 | SEC EDGAR</div>
   </div>
   <div class="nav-section">Overview</div>
   <a class="nav-item" href="#hero-section">Executive Summary</a>
@@ -231,6 +231,7 @@ a:hover { text-decoration: underline; }
   <a class="nav-item" href="#q3fy26-fy26k">FY26 Q3 &rarr; FY26 10-K</a>
   <a class="nav-item" href="#fy26k-q1fy27">FY26 10-K &rarr; FY27 Q1</a>
   <a class="nav-item" href="#q1q2-fy27">FY27 Q1 &rarr; Q2</a>
+  <a class="nav-item" href="#q2q3-fy27">FY27 Q2 &rarr; Q3</a>
 
   <div class="nav-section">Tracked Signals</div>
   <a class="nav-item" href="#sig-export">Export-Control Arc</a>
@@ -242,7 +243,8 @@ a:hover { text-decoration: underline; }
   <a class="nav-item" href="#sig-geo">Geography Re-presentation</a>
   <a class="nav-item" href="#sig-capital">Buybacks / Dividend Ladder</a>
   <a class="nav-item" href="#sig-verbatim">Verbatim Sentence Traces</a>
-  <a class="nav-item" href="#sig-groq">Groq License + Class Action</a>
+  <a class="nav-item" href="#sig-groq">Licenses + Securities Litigation</a>
+  <a class="nav-item" href="#sig-controls">Controls + Investigations</a>
 
   <div class="nav-section">Synthesis</div>
   <a class="nav-item" href="#themes">Themes</a>
@@ -258,8 +260,8 @@ a:hover { text-decoration: underline; }
 <!-- Hero -->
 <div class="hero" id="hero-section">
   <h1>NVDA 10-Q Quarterly Scanner</h1>
-  <div class="tagline">Quarter-over-quarter textual analysis of NVIDIA's 10-Q filings, from FY2024 Q3 (October 2023, filed just after the October 2023 export rules) through FY2027 Q2 (July 2026, filed August 26, 2026), including the FY2024, FY2025, and FY2026 10-K boundary transitions. Each 10-Q restates only the risk factors that changed ("Other than the risk factors listed below, there have been no material changes"), so a risk factor missing from a quarter has not been withdrawn; MD&amp;A, Notes and Legal Proceedings are redlined in full. Transitions from FY2025 Q3 on were re-done in October 2026 from sentence-level signals, with a shift label and a phrase-history line on every finding.</div>
-  <div class="source">Source: SEC EDGAR (CIK 0001045810) | 9 quarterly filings + 3 10-K baselines | FY2024 Q3 &ndash; FY2027 Q2 | Analysis: June 2026, extended October 2026; FY2025 Q3 onward re-done with sentence signals October 2026</div>
+  <div class="tagline">Quarter-over-quarter textual analysis of NVIDIA's 10-Q filings, from FY2024 Q3 (October 2023, filed just after the October 2023 export rules) through FY2027 Q3 (October 2026, filed late on December 9, 2026, after a Form 12b-25 and with disclosure controls found not effective), including the FY2024, FY2025, and FY2026 10-K boundary transitions. Each 10-Q restates only the risk factors that changed ("Other than the risk factors listed below, there have been no material changes"), so a risk factor missing from a quarter has not been withdrawn; MD&amp;A, Notes and Legal Proceedings are redlined in full. Transitions from FY2025 Q3 on were re-done in October 2026 from sentence-level signals, with a shift label and a phrase-history line on every finding.</div>
+  <div class="source">Source: SEC EDGAR (CIK 0001045810) | 10 quarterly filings + 3 10-K baselines | FY2024 Q3 &ndash; FY2027 Q3 | Analysis: June 2026, extended October 2026 and December 2026; FY2025 Q3 onward re-done with sentence signals October 2026</div>
   <button class="expand-btn" id="toggle-all">Expand all</button>
 </div>
 
@@ -310,6 +312,10 @@ a:hover { text-decoration: underline; }
     <div class="signal-card">
       <h3><a href="#q1q2-fy27">11. FY27 Q1 &rarr; Q2 (filed Aug 26, 2026)</a></h3>
       <p>NVIDIA moved from supplier to credit provider. It guaranteed up to $105B of OpenAI's 20-year leases at SB Energy's Ohio campus, committed $36B to backstop AI-cloud capacity, signed MOUs for $500B+ financing platforms, and wrote that its AI-cloud and model-maker customers "lack" investment-grade financing. Supply commitments rose from $119B to $279B, with payments now running into FY2029. NVIDIA issued $25B of notes and added a debt risk factor. Receivables grew to $63.1B on new payment terms of up to one year. H200 China licenses produced a $0.4B charge and under 1% of Data Center revenue. Competition and demand-mismatch risk factors left the update set; they are incorporated by reference, not withdrawn.</p>
+    </div>
+    <div class="signal-card">
+      <h3><a href="#q2q3-fy27">12. FY27 Q2 &rarr; Q3 (filed late, Dec 9, 2026)</a></h3>
+      <p>The controls quarter. Disclosure controls went from "were effective" to "were not effective," and the FY2026 internal-control conclusion, PwC's internal-control report and the Q1/Q2 disclosure-control conclusions "should no longer be relied upon." The material weaknesses are a failed "tone at the top," unreported relationships and unescalated hotline reports. MD&amp;A reports the CEO's resignation for "lack of candor" and his reinstatement 11 days later on White House staff assurances, while Item 1A names SEC, DOJ and Commerce investigations and a December 2025 grand jury subpoena not disclosed in the three filings since. Export compliance turned inward: a Taiwan deliveries review with fines "reasonably possible and could be material," diversion that has "already" hurt the business, and a U.S. customer "with a restricted parent company." China Hopper revenue was $2.4B in the quarter before NVIDIA stopped H200 shipments. Neocloud commitments now take effect only if partners raise financing, and the 2018 class action produced the series' first litigation accrual ($107M). Revenue reached $115.8B and supply commitments $390B.</p>
     </div>
   </div>
 </div>
@@ -2569,12 +2575,295 @@ a:hover { text-decoration: underline; }
 </div>
 
 
+<!-- T12: FY27 Q2 -> FY27 Q3 -->
+<div class="transition-header" id="q2q3-fy27">
+  <h2>FY2027 Q2 &rarr; Q3 &mdash; filed late, Dec 9, 2026, after a Form 12b-25</h2>
+  <div class="sub">Qtrs ended Jul 26, 2026 &rarr; Oct 25, 2026 | Revenue $96.22B &rarr; $115.84B | Operating income $63.73B &rarr; $77.52B | Net income $59.69B &rarr; $65.29B | Diluted EPS $2.46 &rarr; $2.70 | Free cash flow $21.40B &rarr; $43.83B | Long-term debt $32.37B &rarr; $32.37B | Guarantees (max) $108.5B &rarr; $118.0B (Note 10 table; not XBRL-tagged this quarter)</div>
+</div>
+
+<div class="finding-group"><h3><span class="dot" style="background:var(--red)"></span>Internal Control, the Board Investigation and the CEO (Item 4, MD&amp;A, Item 1A)</h3>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Disclosure controls "were effective" &rarr; "were not effective," citing material weaknesses first reported in the Form 12b-25</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Certainty reversed: were effective &rarr; were not effective (+ disclosure; adverse)</p>
+    <p class="qlabel">FY2027 Q2 (Item 4)</p>
+    <blockquote>"Based on their evaluation as of July 26, 2026, our management, including our Chief Executive Officer and Chief Financial Officer, has concluded that our disclosure controls and procedures (as defined in Rule 13a-15(e) under the Exchange Act) <strong>were effective</strong> to provide reasonable assurance..."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 4)</p>
+    <blockquote>"Based on their evaluation as of October 25, 2026, our Chief Executive Officer and our Chief Financial Officer have concluded that our disclosure controls and procedures (as defined in Rule 13a-15(e) under the Exchange Act) <strong>were not effective</strong> to provide reasonable assurance... <strong>due to the material weaknesses in our internal control over financial reporting, as previously disclosed in our Form 12b-25, filed with the SEC on December 4, 2026</strong>, and as described below."</blockquote>
+    <blockquote>"Management performed additional procedures to support the preparation of the Condensed Consolidated Financial Statements included in this Quarterly Report on Form 10-Q and based upon these procedures, management concluded that such Condensed Consolidated Financial Statements fairly present, in all material respects, our financial position..."</blockquote>
+    <p class="history">History: "were effective to provide reasonable assurance" appears in all 12 earlier filings, Q3 FY2024 through Q2 FY2027 (10-Ks included); "not effective" appears in Q3 FY2027 only. Item 4 lies outside the extracted sections, so phrase_history was run against each filing's full text; the new Item 1A factor repeats the conclusion ("we have concluded that our disclosure controls and procedures were not effective as of October 25, 2026").</p>
+    <p>The first adverse controls conclusion in the series, and the reason the 10-Q was late. The filing says the weaknesses "did not result in a misstatement" of past or current statements and that management ran extra procedures to sign off on this quarter's numbers, so no figures are restated.</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">FY2026 internal-control conclusion, PwC's internal-control report, and the Q1/Q2 FY2027 disclosure-control conclusions "should no longer be relied upon"</span>
+    <span class="tag tag-new">New</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Retroactive: three filings' "effective" conclusions withdrawn (+ disclosure; adverse)</p>
+    <p class="qlabel">FY2026 10-K (Item 9A)</p>
+    <blockquote>"Based on our evaluation under the criteria set forth in Internal Control — Integrated Framework, our management concluded that our internal control over financial reporting <strong>was effective</strong> as of January 25, 2026."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 4)</p>
+    <blockquote>"Management's conclusion with respect to the effectiveness of our internal control over financial reporting as of January 25, 2026, included in Item 9A of our Annual Report on Form 10-K for the fiscal year ended January 25, 2026, <strong>should no longer be relied upon</strong>."</blockquote>
+    <blockquote>"PricewaterhouseCoopers LLP's report included in such Form 10-K (<strong>insofar as it relates to the effectiveness of our internal control over financial reporting</strong> as of January 25, 2026) should no longer be relied upon."</blockquote>
+    <blockquote>"Management's conclusions related to the effectiveness of our disclosure controls and procedures included in Item 9A of such Form 10-K and Item 4 of our Quarterly Reports on Form 10-Q for the quarterly periods ended April 26, 2026 and July 26, 2026, should no longer be relied upon."</blockquote>
+    <p class="history">History: "should no longer be relied upon" appears in Q3 FY2027 only (four times, in Item 4 and Item 1A), checked against the full text of all 13 filings.</p>
+    <p>Three periods of control assurances are withdrawn, including the auditor's internal-control opinion, while the audited financial statements themselves are left standing. The June 2026 $25.0B note offering was made while those conclusions stood; one of the new suits (Lynn, under Section 11) targets that offering's documents.</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Weaknesses named: senior management "failed to set an appropriate tone at the top"; hotline reports on "the former executive officer were not escalated"</span>
+    <span class="tag tag-new">New</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Named: entity-level control environment, attributed to senior management (+ disclosure)</p>
+    <p class="qlabel">FY2027 Q3 (Item 4, new)</p>
+    <blockquote>"We did not design and maintain an effective control environment as <strong>senior management failed to set an appropriate tone at the top</strong>."</blockquote>
+    <blockquote>"Senior management failed to report their relationships as required by our Code of Conduct and Conflict of Interest Policy."</blockquote>
+    <blockquote>"Controls over the evaluation and escalation of reports made through our Speak Up Hotline. In particular, <strong>the outcomes of prior reports involving the former executive officer were not escalated</strong> to the appropriate personnel, and our policy did not specify when such matters must be escalated..."</blockquote>
+    <p class="history">History: "tone at the top," "Speak Up" and "were not escalated" appear in Q3 FY2027 only, checked against the full text of all 13 filings. The 10-K risk factor on material weaknesses (FY2024&ndash;FY2026) was hypothetical ("Identification of material weaknesses in our internal controls... may cause investors to lose confidence").</p>
+    <p>These are control-environment weaknesses assigned to senior management, not failures in an accounting process. The hotline sentence says reports about the former executive were made before the board acted and their outcomes never reached the people responsible for disclosure; the filing does not say when they were made. Remediation starts with appointing a Chief Compliance Officer who reports to the board.</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">CEO resignation accepted for "lack of candor," reversed in 11 days on "assurances from senior White House staff," while the DOJ and Commerce investigate</span>
+    <span class="tag tag-signal">Signal</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Contradiction across sections: MD&amp;A cites a "no evidence" assurance; Item 1A and Note 10 name active federal investigations (+ disclosure)</p>
+    <p class="qlabel">FY2027 Q3 (MD&amp;A, new section)</p>
+    <blockquote>"On November 11, 2026, our Board of Directors received and, after considering <strong>Mr. Huang's lack of candor</strong> with respect to the above relationships, accepted Mr. Huang's resignation."</blockquote>
+    <blockquote>"In addition, the Board of Directors received, through outside legal counsel, <strong>assurances from senior White House staff, that the USG had no evidence that Mr. Huang had violated any laws</strong> and that the USG would not have any national security concerns if Mr. Huang was reinstated to his prior positions with NVIDIA."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Note 10 and Item 1A, new)</p>
+    <blockquote>"Government entities, including the SEC, the <strong>U.S. Departments of Justice and Commerce</strong>, and multiple state authorities, are investigating matters related to Megaspeed, or other former or current NVIDIA customers, export control compliance, <strong>Mr. Huang's relationships, decisions, and actions</strong>, our internal controls..."</blockquote>
+    <p class="history">History: "lack of candor," "assurances from senior White House staff," "Interim Chief Executive Officer" and "Departments of Justice" appear in Q3 FY2027 only; "Megaspeed" appears in no earlier filing.</p>
+    <p>The board also determined that the lack of candor "did not extend to any other aspect of his performance." Part of the stated basis for reinstatement is an informal assurance relayed by counsel. The same filing says two federal departments are investigating the CEO's relationships, and that NVIDIA has been answering a grand jury subpoena since December 2025. The filing does not reconcile the two.</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Key-person risk: "longstanding executive team" &rarr; "The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks"; now the lead risk factor</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Realized: generic dependence &rarr; event that "highlighted these risks"; risk-factor order: moved to first (+ firmer)</p>
+    <p class="qlabel">FY2026 10-K (Item 1A)</p>
+    <blockquote>"Additionally, we are highly dependent on the services of our <strong>longstanding executive team</strong>. Failure to ensure effective succession planning, transfer of knowledge, and smooth transitions involving executives and key employees could hinder our strategic planning, execution, and long-term success."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 1A, restated)</p>
+    <blockquote>"We are particularly dependent on our executives to execute our business plan and strategic objectives and their performance is critical to our continued success. <strong>The recent resignation and subsequent reinstatement of our chief executive officer have highlighted these risks</strong> and attracted media coverage and shareholder concerns. These events and the related attention may adversely affect employee morale, investor confidence and our ability to recruit and retain employees."</blockquote>
+    <p class="history">History: "longstanding executive team" appears in the FY2024, FY2025 and FY2026 10-Ks and was never restated in a 10-Q; "recent resignation and subsequent reinstatement" is Q3 FY2027 only. In the same factor, stock-price volatility "as we have experienced in the past and may experience in the future" (FY2024&ndash;FY2026 10-Ks) becomes "which we have recently experienced" (Q3 FY2027 only).</p>
+    <p>The restated set now opens with talent, stock-price volatility and material weaknesses. The commitments-and-guarantees factor that led Q2 is now ninth. The word "longstanding" is gone.</p>
+  </div>
+</div>
+</div>
+
+<div class="finding-group"><h3><span class="dot" style="background:var(--orange)"></span>Government Investigations and Litigation (Item 1A, Note 10)</h3>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">A December 2025 grand jury subpoena on Megaspeed, from the U.S. Attorney's Office (N.D. Cal.), is disclosed for the first time, three filings after it was served</span>
+    <span class="tag tag-new">New</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Named: U.S. Attorney's Office, grand jury subpoena, Megaspeed (+ disclosure); dated event predates three filings</p>
+    <p class="qlabel">FY2026 10-K (Item 1A, filed Feb 25, 2026)</p>
+    <blockquote>"We currently and will likely continue to face legal, administrative and regulatory proceedings, claims, demands and/or investigations involving shareholder, consumer, competition, intellectual property and/or other issues relating to our business. For example, we are defending a securities class action lawsuit..."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 1A, new)</p>
+    <blockquote>"For example, <strong>in December 2025, the U.S. Attorney's Office for the Northern District of California served NVIDIA with a grand jury subpoena</strong> seeking information concerning Megaspeed and related entities and individuals. NVIDIA has produced documents and provided information to the government and is continuing to work cooperatively to respond to the subpoena, including to follow-up requests."</blockquote>
+    <p class="history">History: "subpoena," "U.S. Attorney" and "Megaspeed" appear in no filing from Q3 FY2024 through Q2 FY2027; all three first appear in Q3 FY2027. The FY2026 10-K and the Q1 and Q2 FY2027 10-Qs were all filed after December 2025.</p>
+    <p>This page's Groq / class-action signal had recorded that "subpoena" appeared in no 10-Q. The subpoena was served before the FY2026 10-K and was not mentioned in it or in the two 10-Qs that followed. The filing does not say why it is disclosed now. It is the only dated government action in the new litigation factor.</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">First litigation accrual in the series: "no accrued contingent liabilities ... not probable" &rarr; $107M "probable and estimable" for the 2018 class action settlement</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Certainty: possible &rarr; probable (realized); quant added ($107M); "cannot be reasonably estimated" dropped</p>
+    <p class="qlabel">FY2027 Q2 (Note 10)</p>
+    <blockquote>"As of July 26, 2026, there are <strong>no accrued contingent liabilities</strong> associated with the legal proceedings described above based on our belief that liabilities, while reasonably possible, are not probable. Further, any possible loss or range of loss in these matters cannot be reasonably estimated at this time."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Note 10)</p>
+    <blockquote>"In September 2026, the parties reached an agreement in principle to settle the class action. <strong>We recognized an expense of $107 million</strong> for the estimated settlement amount in excess of the expected insurance benefit."</blockquote>
+    <blockquote>"As of October 25, 2026, $107 million associated with the securities class action lawsuit described above... was accrued based on our belief that <strong>liabilities are probable and estimable</strong>. We record accruals for loss contingencies when losses are probable and reasonably estimable."</blockquote>
+    <p class="history">History: the no-accrual sentence stood, in slightly varying wording, in all 12 filings from Q3 FY2024 to Q2 FY2027 ("have not recorded any accrual" in Q3 FY2024 and the FY2024 10-K, "no accrued contingent liabilities" from Q1 FY2025); "cannot be reasonably estimated at this time" stood in the same 12 filings. Both are absent in Q3 FY2027.</p>
+    <p>The 2017&ndash;2018 crypto-mining case ends after eight years for $107M above insurance. The general "cannot be reasonably estimated" sentence goes with it, so the eight new suits filed November 9 to December 8 over Megaspeed, Mr. Huang and NVIDIA's disclosures get no statement on whether a loss can be estimated, only "the possibility of a material adverse impact."</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">USG security clearances: "Following recent congressional hearings, we are conducting a review of current and historical compliance"</span>
+    <span class="tag tag-new">New</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Named: USG clearances and their reporting obligations; self-review disclosed (+ disclosure)</p>
+    <p class="qlabel">FY2027 Q3 (Item 1A, new)</p>
+    <blockquote>"In addition, NVIDIA and some of its employees have held or currently hold USG clearances that are required for certain USG contracts and activities. These clearances impose, among other things, <strong>reporting obligations</strong> on NVIDIA and our employees. Following recent congressional hearings, we are conducting <strong>a review of current and historical compliance</strong> with such obligations and of our processes and protocols for obtaining and maintaining USG clearances."</blockquote>
+    <blockquote>"Actual or perceived non-compliance could subject us to government inquiries or investigations, administrative action, additional security requirements or oversight, <strong>disqualification from or termination of classified contracts, suspension or revocation of USG clearances</strong>..."</blockquote>
+    <p class="history">History: "clearances" and "congressional hearings" appear in Q3 FY2027 only.</p>
+    <p>This is the third self-review in the filing, after the board investigation and the Taiwan deliveries review. Like the material weaknesses, it concerns duties to report. The filing does not say whether any lapse has been found.</p>
+  </div>
+</div>
+</div>
+
+<div class="finding-group"><h3><span class="dot" style="background:var(--purple)"></span>Export Controls (Item 1A, MD&amp;A, Notes 10 and 13)</h3>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Taiwan deliveries of controlled products to "one customer" under review; "we will self-report"; fines "reasonably possible and could be material"</span>
+    <span class="tag tag-new">New</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">New contingency: reasonably possible, material, not estimable (+ disclosure)</p>
+    <p class="qlabel">FY2027 Q3 (Note 10, MD&amp;A and Item 1A, new)</p>
+    <blockquote>"We continue to review certain <strong>Taiwan deliveries of controlled products involving one customer</strong> to ensure compliance with U.S. export rules and regulations. If we have violated applicable export control rules and regulations with respect to these deliveries, <strong>we will self-report</strong> and could be subject to fines and penalties. We believe potential fines and penalties related to this export control compliance matter are <strong>reasonably possible and could be material</strong>. We cannot estimate a reasonably possible loss or range of loss, given the early stage of this matter and uncertainties."</blockquote>
+    <p class="history">History: "Taiwan deliveries," "self-report" and "reasonably possible and could be material" appear in Q3 FY2027 only, in MD&amp;A, Item 1A and Note 10.</p>
+    <p>NVIDIA's own deliveries, not only its customers' conduct, are now the subject of a disclosed export contingency that could be material but cannot yet be estimated. Taiwan-headquartered customers were $30.3B of Q3 revenue (26%). The first mention already says "continue to review," so the review began before this filing (inferred from the tense). The board investigation is separately "reviewing whether there have been violations of export control rules."</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Diversion reports "may negatively impact" &rarr; "have already and may continue to negatively impact"; the "spirit" / "loopholes" defense deleted</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Realized: may &rarr; have already (+ firmer); deletion of a rebuttal sentence</p>
+    <p class="qlabel">FY2027 Q2 (Item 1A)</p>
+    <blockquote>"While we seek to strictly comply with all applicable export control regulators, reports of diversion of controlled products, even when unsubstantiated and untrue, or any compliance failure at a customer or partner, <strong>may negatively impact</strong> our business, relationships with partners and customers, and our reputation. Incorrect allegations that our compliance efforts satisfy the letter but not the "spirit" of the applicable regulations, as well as incorrect allegations that legitimate and appropriate business is using supposed "loopholes" in the export controls may negatively impact our business..."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 1A)</p>
+    <blockquote>"Despite our compliance efforts, third parties, including our customers, partners and other downstream purchasers, <strong>may divert, reexport, transfer or use our controlled products</strong>, or provide access to computing capacity using our products, in violation of applicable export controls... without our knowledge or consent, <strong>even following sales made in compliance with applicable export controls</strong>."</blockquote>
+    <blockquote>"...reports of diversion of controlled products, even when unsubstantiated and untrue, or any compliance failure at a customer or partner, <strong>have already and may continue to negatively impact</strong> our business, relationships with partners and customers, and our reputation."</blockquote>
+    <p class="history">History: the "may negatively impact" sentence ran in Q1 and Q2 FY2027 (signals: unchanged 2 periods); "spirit" appears from Q1 FY2026 and "loopholes" from Q3 FY2026, both through Q2 FY2027, and neither appears in Q3 FY2027. "may divert, reexport, transfer" is Q3 FY2027 only.</p>
+    <p>A reputational risk is restated as one that has already hurt NVIDIA. The rebuttal that critics misread the rules' "spirit" goes, replaced by an admission that products sold lawfully can still be diverted. A new sentence adds that "allegations of undue influence" in lobbying "have already" hurt the business (Q3 FY2027 only).</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">China Hopper: "less than 1% of Data Center revenue" &rarr; "$2.4 billion," then "no longer shipping H200s" and no successor license sought</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Quant: &lt;1% &rarr; $2.4B (+ disclosure); exit stated: market withdrawn (&minus; China opportunity)</p>
+    <p class="qlabel">FY2027 Q2 (MD&amp;A)</p>
+    <blockquote>"Shipments of Data Center Hopper products to China during the second quarter of fiscal year 2027 were <strong>less than 1% of Data Center revenue</strong>."</blockquote>
+    <p class="qlabel">FY2027 Q3 (MD&amp;A and Item 1A)</p>
+    <blockquote>"Data Center Hopper products revenue to China during the quarter were <strong>$2.4 billion</strong>."</blockquote>
+    <blockquote>"In November 2026, we announced that we are <strong>no longer shipping H200s into the China market</strong>. At present, we are <strong>not pursuing licenses to ship a successor</strong> to the H200 into the China market."</blockquote>
+    <p class="history">History: "less than 1% of Data Center revenue" appears in Q2 FY2027 only; "no longer shipping H200" and "not pursuing licenses" in Q3 FY2027 only. Q1 FY2027 reported no Hopper shipments to China. The H200 tense also moves from "would allow" to "allowed" (signals: realized).</p>
+    <p>$2.4B is 2.2% of Data Center revenue and the largest China Hopper figure in these 10-Qs since the $4.6B of H20 in Q1 FY2026. It is disclosed in the same filing that ends the line. China-headquartered revenue rose from $7.9B to $11.1B. The text still calls the H200 sales "a fraction of the allowed shipments."</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Geography footnote: U.S. revenue "includes revenue from a non-top-five customer headquartered in the United States with a restricted parent company"</span>
+    <span class="tag tag-new">New</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Named (unnamed party): restricted-parent customer inside the U.S. row (+ disclosure)</p>
+    <p class="qlabel">FY2026 10-K (Note 16 footnote)</p>
+    <blockquote>"In fiscal year 2026, we estimate 76% of Data Center revenue from Taiwan-headquartered customers was <strong>attributed to end customers</strong> based in the United States and Europe."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Note 13 footnote, new)</p>
+    <blockquote>"United States is comprised of large, global OEMs, hyperscalers, CSPs, and their fulfillment partners that build NVIDIA GPUs and networking products into complete server systems. Our top five direct United States-headquartered customers represented 76% and 85% of our United States revenue... <strong>This row also includes revenue from a non-top-five customer headquartered in the United States with a restricted parent company</strong>."</blockquote>
+    <p class="history">History: "restricted parent" and "top five direct" appear in Q3 FY2027 only; "attributed to end customers" appears in Q3 FY2026 and the FY2026 10-K and in neither FY2027 10-Q.</p>
+    <p>Since the FY26 Q3 switch to headquarters-basis reporting, a customer's U.S. headquarters puts its revenue in the U.S. row. The footnote says one such customer has a parent on a restricted list. It is not named or sized, and the filing does not connect it to Megaspeed or the Taiwan review. The end-customer estimate that once supported the U.S.-heavy picture is replaced by top-five shares.</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">AI Diffusion replacement: "remain uncertain" &rarr; rule issued, with a BIS license for "Brazil, Indonesia, Malaysia, Singapore and Thailand" regardless of end use</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Realized: forthcoming rule &rarr; effective rule (+ firmer); named: five countries; hedge added: changes "may also be beneficial"</p>
+    <p class="qlabel">FY2027 Q2 (Item 1A)</p>
+    <blockquote>"In May 2025, the USG announced that it would rescind the AI Diffusion IFR and implement a replacement rule. <strong>The scope, timing, and requirements of the forthcoming rule remain uncertain</strong>."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 1A and MD&amp;A)</p>
+    <blockquote>"In November 2026, the USG rescinded the AI Diffusion IFR and issued new export controls addressing <strong>remote access to advanced computing products, effective November 19, 2026</strong>."</blockquote>
+    <blockquote>"The new export control rules also require a BIS license for exports and reexports to, and transfers within, <strong>Brazil, Indonesia, Malaysia, Singapore and Thailand</strong> of covered advanced computing products regardless of the end-use or end-user, unless a specified exclusion applies."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Note 13 footnote, new)</p>
+    <blockquote>"Other includes Brazil, Indonesia, Malaysia, Singapore and Thailand headquartered companies which, in aggregate, were <strong>less than 1% of total revenue</strong> for all periods presented."</blockquote>
+    <p class="history">History: "The scope, timing, and requirements of the forthcoming rule remain uncertain" stood unchanged for 6 periods (Q1 FY2026 to Q2 FY2027, per signals) and is gone in Q3 FY2027. The five-country list and "Future rule changes may also be beneficial" appear in Q3 FY2027 only.</p>
+    <p>The rule NVIDIA called uncertain for six filings is in force, and NVIDIA sizes the five countries at under 1% of revenue on a headquarters basis. On the billing basis used until FY26 Q2, Singapore alone was 22% of revenue, so the headquarters figure says little about how much product ships through these countries (an inference). The same factor now adds an upside clause, naming the Chip Security Act and AI Overwatch Act as possibly helpful.</p>
+  </div>
+</div>
+</div>
+
+<div class="finding-group"><h3><span class="dot" style="background:var(--accent2)"></span>Customer Financing (Note 10, MD&amp;A)</h3>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">Neocloud capacity commitments $36B &rarr; $32B, now "take effect only if the neoclouds secure financing"; "The substantial majority ... have not yet taken effect"</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Condition added: financing and ready-for-service (&minus; softer commitment); realized: partners "have experienced" capital-raising delays</p>
+    <p class="qlabel">FY2027 Q2 (MD&amp;A)</p>
+    <blockquote>"Our commitments, which are typically six years in duration, totaled <strong>$36 billion</strong> as of July 26, 2026, and decrease as capacity is used by third-party customers or by us for our research and development efforts."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Note 10)</p>
+    <blockquote>"Our commitments <strong>take effect only if the neoclouds secure financing</strong> to purchase the data center infrastructure products and the related compute capacity is deployed, made operational, and accepted by us. <strong>The substantial majority of these commitments have not yet taken effect</strong>. The maximum commitment presented assumes these contingencies are satisfactorily resolved."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Item 1A)</p>
+    <blockquote>"Our neocloud partners <strong>have experienced, and may continue to experience, delays or changes in planned capital raising</strong> and challenges securing land and power or completing data center infrastructure on schedule."</blockquote>
+    <p class="history">History: "take effect only if," "have not yet taken effect" and "delays or changes in planned capital raising" appear in Q3 FY2027 only. The partner label went "Neocloud builders" (Q3 FY2026, FY2026 10-K) &rarr; "AI clouds" (Q1&ndash;Q2 FY2027) &rarr; "neoclouds," footnoted "Formerly referred to as 'AI cloud agreements'" (Q3 FY2027).</p>
+    <p>Q2 presented the $36B without conditions. Q3's $32B is mostly not in force and depends on partners raising money that, the same filing says, has been delayed. That lowers NVIDIA's near-term exposure, and it shows the financing gap Q2 described ("currently lack ... investment-grade financing capacity") has already slowed deployments. MD&amp;A adds: "Recently, these challenges have elevated."</p>
+  </div>
+</div>
+
+<div class="finding">
+  <div class="finding-header" onclick="this.parentElement.classList.toggle('open')">
+    <span class="arrow">&#9654;</span>
+    <span class="title">SB Energy / OpenAI guarantees: first phase "expected in fiscal year 2029" &rarr; "originally scheduled for fiscal year 2029"; effect "requires SB Energy to successfully finance the project"</span>
+    <span class="tag tag-changed">Changed</span>
+  </div>
+  <div class="finding-body">
+    <p class="shift">Hedge: expected &rarr; originally scheduled (&minus; softer); condition added: lessor financing</p>
+    <p class="qlabel">FY2027 Q2 (Note 10)</p>
+    <blockquote>"Each guarantee generally becomes effective upon commencement of the applicable lease, with corresponding guarantee amounts increasing, as each of the nine phases of data center construction is completed, the first of which is <strong>expected in fiscal year 2029</strong>."</blockquote>
+    <p class="qlabel">FY2027 Q3 (Note 10)</p>
+    <blockquote>"Each guarantee generally becomes effective upon commencement of the applicable lease, which cannot occur before ready-for-service conditions are satisfied. Those conditions relate to the completion and commissioning of the building and power infrastructure, which <strong>requires SB Energy to successfully finance the project</strong>. Guarantee amounts increase as each of the nine phases of data center construction is completed, the first of which is <strong>originally scheduled for fiscal year 2029</strong>."</blockquote>
+    <p class="history">History: "expected in fiscal year 2029" appears in Q2 FY2027 only; "originally scheduled" and "successfully finance the project" in Q3 FY2027 only. The termination trigger, "OpenAI achieving a satisfactory credit rating," is kept. The new risk factor adds "SB Energy may not complete or deliver the infrastructure as expected or on schedule."</p>
+    <p>"Originally scheduled" is the wording a filer uses for a date that may move. Both ends of the $105B cap now carry conditions: the lessor has to finance the build before any guarantee takes effect, and the tenant's credit rating ends it. Total guarantee exposure still rose to $118.0B, because two new power and GPU-systems guarantees add $9.5B; the note adds "To date, we have not made any payments related to our guarantees."</p>
+  </div>
+</div>
+</div>
+
+
 <!-- ==================== TRACKED SIGNALS ==================== -->
 
 <div class="section" id="sig-export">
   <div class="section-header"><h2>#1: Export-Control Language Arc</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">1</span> From "20-25% of Data Center Revenue" to Foreclosure to H200 Licenses</h3>
+    <h3><span class="num">1</span> From "20-25% of Data Center Revenue" to Foreclosure, H200 Licenses and a Self-Review</h3>
     <table class="data-table">
       <thead><tr><th>Period</th><th>Disclosure</th></tr></thead>
       <tbody>
@@ -2590,6 +2879,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 10-K</td><td>"As of the end of fiscal year 2026, we were effectively foreclosed"; "will help" &rarr; "helped"; cumulative H20 license revenue ~$60M; 15% sentence moves to past tense ("did not publish"); Feb 2026 H200 license with U.S. inspection and 25% tariff; fee pass-through risk becomes tariff pass-through; Beijing "restricted" &rarr; "discouraged" purchases</td></tr>
         <tr><td>FY27 Q1</td><td class="val-new">Zero Hopper-to-China vs $4.6B y/y; foreclosure sentence carves out "uncontrolled products... such as gaming and workstation GPUs"; ~$60M H20 sentence deleted; H200 still no revenue; RASA pending; NVIDIA has assisted authorities on "attempted diversion"</td></tr>
         <tr><td>FY27 Q2</td><td class="val-neg">H200 sales "restricted by the PRC government"; $0.4B H200 charge; shipments &lt;1% of Data Center revenue; tariff not passed on; H20 recast as "would have allowed... unable to sell"; 15% sentence deleted</td></tr>
+        <tr><td>FY27 Q3</td><td class="val-neg">China Hopper revenue $2.4B in the quarter (Q2: &lt;1% of Data Center revenue), then "no longer shipping H200s" and no successor license sought; AI Diffusion replacement in force Nov 19, 2026 (remote access; BIS license for Brazil, Indonesia, Malaysia, Singapore, Thailand); Taiwan deliveries under review, fines "reasonably possible and could be material"; diversion reports "have already" hurt; restated factor drops the foreclosure, "disproportionate impact" and "design-out" paragraphs and adds that rule changes "may also be beneficial"</td></tr>
       </tbody>
     </table>
   </div>
@@ -2613,6 +2903,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 10-K</td><td>FY: 22% and 14% &mdash; letter labels dropped</td><td>"some individually representing 10% or more" repeated; "AI model makers" replace "hyperscale, consumer internet companies"</td></tr>
         <tr><td>FY27 Q1</td><td class="val-neg">21%, 17%, 16% (54% combined)</td><td>"Neocloud builders" &rarr; "AI Clouds"; AI research and deployment company sentence repeats</td></tr>
         <tr><td>FY27 Q2</td><td class="val-pos">One at 16% (H1: 16/15/13%); first single-customer quarter since FY24 Q3</td><td>AI research and deployment company sentence repeats; Taiwan-HQ revenue $12.0B &rarr; $27.0B</td></tr>
+        <tr><td>FY27 Q3</td><td>14%, 11%, 11% (9M: 13/12/12/11%)</td><td>AI research and deployment company sentence repeats; "AI clouds" &rarr; "neoclouds," "AI model makers" &rarr; "frontier labs"; new footnotes give top-five shares of U.S. (76%), Taiwan (91%) and China (77%) revenue and a U.S. customer "with a restricted parent company"</td></tr>
       </tbody>
     </table>
     <h3 style="margin-top:18px;">Accounts-Receivable Concentration</h3>
@@ -2630,11 +2921,12 @@ a:hover { text-decoration: underline; }
         <tr><td>Jan 25, 2026</td><td>Three: 25/18/13%</td></tr>
         <tr><td>Apr 26, 2026</td><td class="val-neg">Three: 30/18/16% (64% combined &mdash; series high)</td></tr>
         <tr><td>Jul 26, 2026</td><td class="val-neg">Five: 22/14/13/11/10% (70% combined &mdash; series high); AR $63.1B on payment terms up to one year</td></tr>
+        <tr><td>Oct 25, 2026</td><td>Two: 18/17% (35% combined); AR $81.0B, DSO 64 days (XBRL-derived)</td></tr>
       </tbody>
     </table>
     <ul>
-      <li><strong>Taxonomy rewrites:</strong> FY25 Q1 defines indirect customers (incl. "startups," dropped from Q2); FY26 Q3 adds "Neocloud builders" and the concentration-trend sentence; the FY26 10-K replaces "hyperscale, consumer internet companies" with "AI model makers" and drops the lettered labels; FY27 Q1 renames "Neocloud builders" to "AI Clouds".</li>
-      <li>The unnamed "AI research and deployment company" appears in every concentration note from FY2026 Q1 through FY2027 Q2.</li>
+      <li><strong>Taxonomy rewrites:</strong> FY25 Q1 defines indirect customers (incl. "startups," dropped from Q2); FY26 Q3 adds "Neocloud builders" and the concentration-trend sentence; the FY26 10-K replaces "hyperscale, consumer internet companies" with "AI model makers" and drops the lettered labels; FY27 Q1 renames "Neocloud builders" to "AI Clouds"; FY27 Q3 reverses to "neoclouds" (footnoted "Formerly referred to as 'AI cloud agreements'") and replaces "AI model makers" with "frontier labs".</li>
+      <li>The unnamed "AI research and deployment company" appears in every concentration note from FY2026 Q1 through FY2027 Q3.</li>
     </ul>
   </div>
 </div>
@@ -2642,7 +2934,7 @@ a:hover { text-decoration: underline; }
 <div class="section" id="sig-commitments">
   <div class="section-header"><h2>#3: Purchase Commitments Trajectory</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">3</span> $17B to $279B in Eleven Filings</h3>
+    <h3><span class="num">3</span> $17B to $390B in Twelve Filings</h3>
     <table class="data-table">
       <thead><tr><th>Period</th><th>Inventory / mfg-supply</th><th>Cloud &amp; other</th><th>Investment commitments</th></tr></thead>
       <tbody>
@@ -2658,11 +2950,13 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 10-K</td><td class="val-pos">$95.2B</td><td>$27B cloud; $3.4B other</td><td>$11.4B</td></tr>
         <tr><td>FY27 Q1</td><td class="val-neg">$119B ($95B payable within FY2027)</td><td>$30B cloud; $6B other vendor</td><td class="val-neg">$27B</td></tr>
         <tr><td>FY27 Q2</td><td class="val-neg">$279B ($92B rest of FY27, $87B FY28, $88B FY29; "primarily memory and manufacturing facilities")</td><td>$29B cloud; $36B AI-cloud capacity backstop; $25B + $20B (third-party) leases; $8B capex</td><td>$25B</td></tr>
+        <tr><td>FY27 Q3</td><td class="val-neg">$390B ($69B rest of FY27, $203B FY28, $92B FY29) + $8B prepaid to suppliers</td><td>$28B cloud; $32B neocloud capacity ("substantial majority" not yet in effect); $74B leases not commenced (third-party line folded in: "We may assign some of these leases"); $6B capex</td><td>$20B (+$11B after quarter end)</td></tr>
       </tbody>
     </table>
     <ul>
       <li>FY26 10-K header rewrite (kept in FY27 Q1): commitments reflect "datacenter-scale production and longer future ordering horizons" (was "long lead and cycle times"); counterparties become "our supply vendors" (was "contract manufacturers"). The same 10-K drops "DGX Cloud offerings" from the stated purpose of the cloud commitments.</li>
       <li>FY27 Q2: supply agreements "may be cancelable" (Q1: "are cancellable"); new guarantee table: $3.5B AI-cloud lease guarantees + $105B SB Energy/OpenAI = $108.5B maximum gross exposure; total Note 10 commitments $366B plus $56B "additional commitments".</li>
+      <li>FY27 Q3: Note 10 commitments total $518B; guarantees $118.0B maximum gross exposure ($3.5B neocloud leases, $105.0B SB Energy, $9.5B new power and GPU-systems guarantees); neocloud commitments "take effect only if the neoclouds secure financing"; SB Energy's first phase "originally scheduled" for FY2029.</li>
       <li>FY26 Q3 adds the cloud hedge: "Some cloud service capacity may be reduced, terminated or sold to others by the CSPs."</li>
       <li>Prepaid supply/capacity agreements: $3.7B (Oct 2023) &rarr; $5.5B (Apr 2024) &rarr; $3.5B (Oct 2025); the line disappears from FY27 Q1's Other Assets presentation.</li>
     </ul>
@@ -2672,7 +2966,7 @@ a:hover { text-decoration: underline; }
 <div class="section" id="sig-investments">
   <div class="section-header"><h2>#4: Investment / Ecosystem-Financing Arc</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">4</span> Non-Marketable Portfolio: $1.5B to $47.9B; Total Equity Investments $99B</h3>
+    <h3><span class="num">4</span> Non-Marketable Portfolio: $1.5B to $61.7B; Total Equity Investments $114B</h3>
     <table class="data-table">
       <thead><tr><th>Balance date</th><th>Non-marketable equity</th><th>Quarterly net additions</th><th>Cumulative unrealized gains</th></tr></thead>
       <tbody>
@@ -2686,6 +2980,7 @@ a:hover { text-decoration: underline; }
         <tr><td>Jan 25, 2026</td><td class="val-pos">$22,251M</td><td>~+$14B implied in Q4 (FY: $17,444M)</td><td>$2,700M (gross)</td></tr>
         <tr><td>Apr 26, 2026</td><td class="val-neg">$42,336M</td><td class="val-neg">$17,899M</td><td>$5,300M</td></tr>
         <tr><td>Jul 26, 2026</td><td class="val-neg">$47,898M</td><td>$13,106M (&minus;$12,323M reclass to marketable)</td><td>$9,100M</td></tr>
+        <tr><td>Oct 25, 2026</td><td class="val-neg">$61,650M</td><td>$15,431M (&minus;$1,846M impairments and losses)</td><td>$9,900M (gross; $2.2B losses and impairments)</td></tr>
       </tbody>
     </table>
     <ul>
@@ -2697,6 +2992,8 @@ a:hover { text-decoration: underline; }
       <li><strong>Circularity sentences in the filings:</strong> "AI model makers that may indirectly purchase or use our products in the cloud" (FY27 Q1, deleted in FY27 Q2 when MD&amp;A switched to the $99B total); the revenue-side "AI research and deployment company" disclosure runs from FY26 Q1.</li>
       <li>FY27 Q1 other income $15,929M, "primarily driven by unrealized gains on investments in publicly-held equity securities of $13.4 billion and non-marketable equity securities of $2.6 billion" &mdash; 23% of $69.9B pre-tax income.</li>
       <li>FY27 Q2 other income, net $7,773M (gains from equity securities $7,771M) &mdash; 11% of $71.5B pre-tax income. H1 purchases of equity securities $42.4B.</li>
+      <li>FY27 Q3 other income, net $1,497M &mdash; 1.9% of $79.0B pre-tax income &mdash; after $1.8B of non-marketable impairments; the investment risk factor now reads "as we recognize investment losses and impairments." MD&amp;A: equity investments $114B and commitments $20B, plus $11B purchased or committed after quarter end; one private holding had a $12.7B unrealized gain in November 2026 on an observable transaction. The guarantees, classified as credit derivatives, carry a $450M asset.</li>
+      <li><strong>Licenses and acquisitions:</strong> Poolside license and hires, $6.6B consideration ($5.3B goodwill), August 2026; Hugging Face, $11.9B cash plus up to $1.0B retention, agreed September 2026, pending approval.</li>
     </ul>
   </div>
 </div>
@@ -2704,7 +3001,7 @@ a:hover { text-decoration: underline; }
 <div class="section" id="sig-inventory">
   <div class="section-header"><h2>#5: Inventory + H20 Charge Mechanics</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">5</span> Inventory Up 6.6x in Under Three Years; the $4.5B H20 Charge Decomposed</h3>
+    <h3><span class="num">5</span> Inventory Up 8.3x in Three Years; the $4.5B H20 Charge Decomposed</h3>
     <table class="data-table">
       <thead><tr><th>Balance date</th><th>Raw materials</th><th>WIP</th><th>Finished</th><th>Total</th><th>Provisions</th></tr></thead>
       <tbody>
@@ -2719,12 +3016,13 @@ a:hover { text-decoration: underline; }
         <tr><td>Jan 25, 2026</td><td>$3,807M</td><td>$8,822M</td><td>$8,774M</td><td>$21,403M</td><td>FY26 $7.2B</td></tr>
         <tr><td>Apr 26, 2026</td><td class="val-neg">$6,647M (+75% q/q)</td><td>$9,949M</td><td>$9,201M</td><td>$25,797M</td><td>$0.8B + $0.3B excess-obligation</td></tr>
         <tr><td>Jul 26, 2026</td><td class="val-neg">$11,341M (+71% q/q)</td><td>$13,377M</td><td>$6,857M</td><td>$31,575M</td><td>Q2 $784M + $201M excess-obligation; H1 H200 charge $0.4B</td></tr>
+        <tr><td>Oct 25, 2026</td><td class="val-neg">$15,802M (+39% q/q)</td><td>$17,767M</td><td>$6,155M</td><td>$39,724M</td><td>Q3 $680M + $114M excess-obligation; $633M release; net &minus;0.1 pt</td></tr>
       </tbody>
     </table>
     <ul>
       <li><strong>H20 charge split (FY26 Q1):</strong> $2.3B inventory provision in cost of revenue (incl. $1.9B H20 product inventory) + remainder in excess inventory purchase obligation liabilities = $4.5B total; the charge was "less than what we initially anticipated as we were able to re-use certain materials."</li>
-      <li><strong>Net GM impact of provisions/releases:</strong> FY26 Q1 $5.3B / $436M (&minus;11.0 pts) &rarr; Q2 $1.0B / $501M incl. $180M H20 release (&minus;1.1) &rarr; Q3 $410M / $366M (&minus;0.1) &rarr; FY27 Q1 $1.1B / $103M (&minus;1.2) &rarr; FY27 Q2 $985M / $177M (&minus;0.8).</li>
-      <li>Excess-inventory purchase obligation liability: $2,739M (Jan 2026) &rarr; $3,121M (Apr 2026) &rarr; $2,138M (Jul 2026).</li>
+      <li><strong>Net GM impact of provisions/releases:</strong> FY26 Q1 $5.3B / $436M (&minus;11.0 pts) &rarr; Q2 $1.0B / $501M incl. $180M H20 release (&minus;1.1) &rarr; Q3 $410M / $366M (&minus;0.1) &rarr; FY27 Q1 $1.1B / $103M (&minus;1.2) &rarr; FY27 Q2 $985M / $177M (&minus;0.8) &rarr; FY27 Q3 $794M / $633M (&minus;0.1).</li>
+      <li>Excess-inventory purchase obligation liability: $2,739M (Jan 2026) &rarr; $3,121M (Apr 2026) &rarr; $2,138M (Jul 2026) &rarr; $2,200M (Oct 2026).</li>
       <li>Finished goods spiked 2.7x sequentially in FY26 Q2 (Blackwell racks); raw materials +75% sequentially in FY27 Q1, the quarter the memory-cost sentence appears.</li>
     </ul>
   </div>
@@ -2733,7 +3031,7 @@ a:hover { text-decoration: underline; }
 <div class="section" id="sig-gm">
   <div class="section-header"><h2>#6: Gross Margin Arc</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">6</span> 74.0% &rarr; 78.4% Peak &rarr; 60.5% Trough &rarr; 75.0%</h3>
+    <h3><span class="num">6</span> 74.0% &rarr; 78.4% Peak &rarr; 60.5% Trough &rarr; 74.8%</h3>
     <table class="data-table">
       <thead><tr><th>Period</th><th>Revenue</th><th>Data Center</th><th>GM</th><th>Stated driver</th></tr></thead>
       <tbody>
@@ -2748,6 +3046,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 10-K</td><td>$215.9B</td><td>&mdash;</td><td>71.1%</td><td>HGX &rarr; full-systems transition + H20 charge</td></tr>
         <tr><td>FY27 Q1</td><td>$81.6B (+85%)</td><td>$75.2B (+92%)</td><td>74.9%</td><td>Prior-year charge non-recurrence; provisions $1.1B (&minus;1.2 pts)</td></tr>
         <tr><td>FY27 Q2</td><td>$96.2B (+106%)</td><td>$89.0B (+117%)</td><td>75.0%</td><td>"improved mix from Blackwell Ultra"; net provisions &minus;0.8 pts</td></tr>
+        <tr><td>FY27 Q3</td><td>$115.8B (+103%)</td><td>$107.6B (+110%)</td><td>74.8%</td><td>"decreased slightly sequentially, reflecting the initial Rubin ramp"; net provisions &minus;0.1 pt</td></tr>
       </tbody>
     </table>
   </div>
@@ -2769,12 +3068,14 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 Q3 (HQ basis, recast)</td><td>$39,177M</td><td class="val-neg">&mdash;</td><td>$13,751M</td><td>$2,973M</td><td>$57,006M</td><td>31%</td></tr>
         <tr><td>FY27 Q1 (HQ basis)</td><td class="val-pos">$63,769M (78%)</td><td>&mdash;</td><td>$12,006M</td><td>$4,550M</td><td>$81,615M</td><td class="val-neg">22%</td></tr>
         <tr><td>FY27 Q2 (HQ basis)</td><td>$60,074M (62%)</td><td>&mdash;</td><td class="val-pos">$26,985M</td><td>$7,880M</td><td>$96,221M</td><td>38%</td></tr>
+        <tr><td>FY27 Q3 (HQ basis)</td><td>$72,899M (63%)</td><td>&mdash;</td><td>$30,295M</td><td class="val-neg">$11,050M</td><td>$115,844M</td><td>37%</td></tr>
       </tbody>
     </table>
     <ul>
       <li><strong>Singapore arc:</strong> FY25 Q1 footnote ("most of the shipments... went to either the United States or Taiwan... Shipments to Singapore were insignificant") &rarr; FY26 Q1 quantification (20% of billings, "Over 99% of controlled Data Center compute revenue billed to Singapore was for orders from U.S.-based customers," with the ECCN product list) &rarr; FY26 Q3 recast eliminates the line at its 22%-of-billings peak.</li>
       <li><strong>HQ-basis footnotes:</strong> "We believe changing to revenue based upon the location of our customers' headquarters provides a better representation... Prior period information has been recast"; 86% of Data Center revenue from Taiwan-headquartered customers is attributed to U.S./Europe end customers.</li>
-      <li><strong>China zeroing:</strong> FY27 Q1 MD&amp;A: "No shipments of Data Center Hopper products to China occurred during the quarter, compared with $4.6 billion in the first quarter of fiscal year 2026."</li>
+      <li><strong>China zeroing, then $2.4B, then exit:</strong> FY27 Q1 MD&amp;A: "No shipments of Data Center Hopper products to China occurred during the quarter, compared with $4.6 billion in the first quarter of fiscal year 2026." FY27 Q2: under 1% of Data Center revenue. FY27 Q3: $2.4B, followed by the November 2026 halt of H200 shipments.</li>
+      <li><strong>FY27 Q3 footnotes:</strong> each region is described ("United States is comprised of large, global OEMs, hyperscalers, CSPs, and their fulfillment partners") with top-five customer shares (U.S. 76%, Taiwan 91%, China 77% of the region's Q3 revenue); the U.S. row "includes revenue from a non-top-five customer headquartered in the United States with a restricted parent company"; the five countries newly subject to BIS licensing were "less than 1% of total revenue." The 10-K's end-customer attribution for Taiwan is not repeated.</li>
     </ul>
   </div>
 </div>
@@ -2782,7 +3083,7 @@ a:hover { text-decoration: underline; }
 <div class="section" id="sig-capital">
   <div class="section-header"><h2>#8: Buybacks / Dividend Ladder</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">8</span> $25B &rarr; $50B &rarr; $60B &rarr; $80B Authorizations; Dividend 25x</h3>
+    <h3><span class="num">8</span> $25B &rarr; $50B &rarr; $60B &rarr; $80B &rarr; $150B Authorizations; Dividend 25x</h3>
     <table class="data-table">
       <thead><tr><th>Quarter</th><th>Repurchased</th><th>Authorization events</th><th>Dividends paid</th></tr></thead>
       <tbody>
@@ -2796,6 +3097,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 10-K</td><td>FY2026: $40.4B</td><td>&mdash;</td><td>&mdash;</td></tr>
         <tr><td>FY27 Q1</td><td class="val-neg">$20.2B (108M)</td><td class="val-neg">$38.5B remaining; May 18, 2026: +$80.0B; dividend $0.01 &rarr; $0.25</td><td>$243M</td></tr>
         <tr><td>FY27 Q2</td><td>$19.7B (94M)</td><td>$99.3B remaining; $25.0B notes issued June 2026</td><td class="val-neg">$6.0B</td></tr>
+        <tr><td>FY27 Q3</td><td class="val-neg">$22.2B (100M)</td><td class="val-new">September 2026: +$150.0B; $227.3B remaining; 3.20% notes due 2026 ($1.0B) repaid</td><td>$6.0B</td></tr>
       </tbody>
     </table>
   </div>
@@ -2815,6 +3117,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 Q1</td><td>Surge sentence dropped for cadence language; non-binding-announcement caveat added (repeated in Q3 FY26, the FY26 10-K and FY27 Q1)</td></tr>
         <tr><td>FY27 Q1</td><td class="val-new">"Supply availability affecting memory, and other components, as well as rising prices, may drive the prices for data center buildouts higher" &mdash; first memory-inflation sentence</td></tr>
         <tr><td>FY27 Q2</td><td class="val-new">"currently experiencing certain supply constraints"; commitments "to meet demand for the next several years"; demand-mismatch risk factor not restated (incorporated by reference)</td></tr>
+        <tr><td>FY27 Q3</td><td class="val-new">"With demand continuing to outpace supply" (Q3 only); "We continue to experience certain supply constraints"; customers may defer "new and existing architectures" for lack of infrastructure and "limited capital to fund purchases"; demand-mismatch factor restated in full</td></tr>
       </tbody>
     </table>
     <h3 style="margin-top:18px;">(b) Liquidity Sufficiency &mdash; Progressive Deletion</h3>
@@ -2829,6 +3132,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 Q3</td><td class="val-neg">"our future obligations" &mdash; unenumerated, in the Intel/OpenAI/Anthropic quarter</td></tr>
         <tr><td>FY27 Q1</td><td class="val-new">Re-anchored: "$50.3 billion in cash, cash equivalents, and marketable debt securities as well as $30.2 billion of marketable equity securities... finance future capital requirements and commitments"</td></tr>
         <tr><td>FY27 Q2</td><td>Unchanged wording; $56.6B cash and debt securities + $42.8B marketable equity; $33.5B senior notes now outstanding</td></tr>
+        <tr><td>FY27 Q3</td><td>Unchanged wording ("including our future obligations"); $53.5B cash and debt securities + $44.2B marketable equity; Hugging Face to be funded "with cash on hand"</td></tr>
       </tbody>
     </table>
     <h3 style="margin-top:18px;">(c) Gross-Margin Driver</h3>
@@ -2844,6 +3148,7 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 Q3 (73.4%)</td><td>"improved mix and cost structure"; cost-of-revenue definition quietly adds "memory and component costs, tariffs"</td></tr>
         <tr><td>FY27 Q1 (74.9%)</td><td>Prior-year charge non-recurrence</td></tr>
         <tr><td>FY27 Q2 (75.0%)</td><td>"improved mix from Blackwell Ultra"</td></tr>
+        <tr><td>FY27 Q3 (74.8%)</td><td>"decreased slightly sequentially, reflecting the initial Rubin ramp"</td></tr>
       </tbody>
     </table>
     <h3 style="margin-top:18px;">(d) Forward Platform: Blackwell &rarr; Rubin</h3>
@@ -2859,21 +3164,45 @@ a:hover { text-decoration: underline; }
         <tr><td>FY26 10-K</td><td class="val-new">Rubin "expected to commence production shipments in the second half of fiscal year 2027"; delays "has and may in the future cause"</td></tr>
         <tr><td>FY27 Q1</td><td>"We expect our Rubin platform to start shipping in the second half of fiscal year 2027"; delays "has caused"</td></tr>
         <tr><td>FY27 Q2</td><td class="val-new">"Vera Rubin, began production shipments in the third quarter of fiscal year 2027"</td></tr>
+        <tr><td>FY27 Q3</td><td>"we commenced production shipments to customers of our next-generation Rubin systems"; "our fastest architecture ramp ever" (Q3 only); the Q2 sentence "We will be shipping both Blackwell and Rubin systems in the future" is dropped</td></tr>
       </tbody>
     </table>
   </div>
 </div>
 
 <div class="section" id="sig-groq">
-  <div class="section-header"><h2>#10: Groq License + Securities Class Action</h2></div>
+  <div class="section-header"><h2>#10: Groq / Poolside Licenses + Securities Litigation</h2></div>
   <div class="signal-card full">
-    <h3><span class="num">10</span> A $17B IP License and an Eight-Year-Old Case Reaching Certification</h3>
+    <h3><span class="num">10</span> A $17B IP License, an Eight-Year-Old Case Settled, and Eight New Suits</h3>
     <ul>
       <li><strong>Groq structure (FY2026 10-K, Note 2):</strong> December 2025 non-exclusive license for Groq's language processing unit technology plus hiring of certain Groq employees. "No customer contracts, existing products, or equity interests were purchased."</li>
       <li><strong>Accounting:</strong> $14.4B goodwill (85% of consideration, attributed to workforce and future development, recorded in Compute &amp; Networking) + $2.5B developed-technology intangible, cost-to-recreate methodology, five-year useful life. "The goodwill is tax deductible."</li>
       <li><strong>Consideration:</strong> $13.0B paid at closing + $4B (incl. imputed interest) payable within one year; FY2027 Q1 still carries $3,957M of accrued purchase consideration; FY2027 Q2 shows a $2,944M Groq payment in financing cash flows, leaving $986M accrued. Pro forma results not presented because the effect was not material.</li>
-      <li><strong>Securities class action (2018 stock-drop case) procedural arc across the filings:</strong> cert petition (Mar 2024) &rarr; SCOTUS granted (Jun 17, 2024) &rarr; writ dismissed as improvidently granted (Dec 11, 2024) &rarr; remanded (Feb 20, 2025) &rarr; district court granted class certification (Mar 25, 2026), covering purchasers from August 10, 2017 to November 15, 2018 &rarr; Rule 23(f) petition to the Ninth Circuit (Apr 8, 2026) &rarr; petition sentence deleted in FY27 Q2 with no disposition stated.</li>
-      <li>Every quarter in the series states no accrued contingent liabilities; "DOJ" and "subpoena" appear in no 10-Q.</li>
+      <li><strong>Securities class action (2018 stock-drop case) procedural arc across the filings:</strong> cert petition (Mar 2024) &rarr; SCOTUS granted (Jun 17, 2024) &rarr; writ dismissed as improvidently granted (Dec 11, 2024) &rarr; remanded (Feb 20, 2025) &rarr; district court granted class certification (Mar 25, 2026), covering purchasers from August 10, 2017 to November 15, 2018 &rarr; Rule 23(f) petition to the Ninth Circuit (Apr 8, 2026) &rarr; petition sentence deleted in FY27 Q2 with no disposition stated &rarr; agreement in principle to settle (September 2026), $107M expense "in excess of the expected insurance benefit," stipulation filed November 24, 2026, subject to court approval (FY27 Q3).</li>
+      <li>Through FY27 Q2 every filing stated no accrued contingent liabilities, and "subpoena" appeared in no filing. FY27 Q3 accrues $107M for the settlement and discloses a December 2025 grand jury subpoena from the U.S. Attorney's Office for the Northern District of California concerning Megaspeed.</li>
+      <li><strong>New suits, November 9 &ndash; December 8, 2026 (FY27 Q3, Note 10):</strong> three putative class actions (Kistenmacher, Exchange Act, class period December 19, 2024 to November 12, 2026; Lee, with similar claims; Lynn, Securities Act Section 11, over the June 2026 bond offering, alleging non-disclosure of Mr. Huang's relationships and of "how NVIDIA's revenue was related to financing commitments to customers") and five derivative suits (Vanegas, Schnipper, Jennis, Arrington, Sherrill), one of which challenges the directors' decision to reinstate Mr. Huang.</li>
+      <li><strong>Poolside (FY27 Q3, Note 15):</strong> a Groq-style non-exclusive license plus hires, August 2026: $6.6B consideration, $4.0B payable through November 2027, $5.3B goodwill (primarily tax deductible) and a $1.2B five-year intangible. Groq's remaining accrual is $1.0B.</li>
+    </ul>
+  </div>
+</div>
+
+<div class="section" id="sig-controls">
+  <div class="section-header"><h2>#11: Controls, Investigations and the CEO</h2></div>
+  <div class="signal-card full">
+    <h3><span class="num">11</span> Twelve "Effective" Conclusions, Then "Not Effective" and Three Withdrawn</h3>
+    <table class="data-table">
+      <thead><tr><th>Period</th><th>Disclosure controls / ICFR</th><th>Government matters disclosed</th></tr></thead>
+      <tbody>
+        <tr><td>FY24 Q3 &ndash; FY27 Q1</td><td>"were effective" every filing; 10-Ks: ICFR effective, PwC opinion</td><td>Competition-regulator "requests for information"; China SAMR Mellanox finding (from FY26 Q3); no subpoena named</td></tr>
+        <tr><td>FY27 Q2</td><td>"were effective"</td><td>Export rules "have already" led to "inquiries and investigations from foreign governments"</td></tr>
+        <tr><td>FY27 Q3</td><td class="val-neg">"were not effective"; three material weaknesses; FY26 ICFR conclusion, PwC ICFR report and FY26/Q1/Q2 disclosure-control conclusions "should no longer be relied upon"</td><td class="val-neg">Board investigation (from Nov 8, 2026); December 2025 grand jury subpoena; SEC, DOJ, Commerce and state investigations; congressional inquiries; Taiwan deliveries review; USG clearance review</td></tr>
+      </tbody>
+    </table>
+    <ul>
+      <li><strong>Timeline in the FY27 Q3 MD&amp;A:</strong> Nov 8 independent investigation begins &rarr; Nov 11 resignation accepted "after considering Mr. Huang's lack of candor"; CFO Colette Kress interim CEO, Harvey C. Jones chair &rarr; Nov 17 National Security and Export Control Oversight Committee &rarr; Nov 22 reinstatement, citing "assurances from senior White House staff" &rarr; Nov 30 expanded export-compliance program &rarr; Dec 1&ndash;3 closed-door interviews and Senate Banking testimony &rarr; Dec 10 House Intelligence testimony scheduled.</li>
+      <li><strong>Material weaknesses (Item 4):</strong> control environment ("tone at the top"); senior management's failure to report relationships; no controls to route relationship information to financial reporting and the Disclosure Committee, or to escalate Speak Up Hotline outcomes. Remediation: executive training, a Chief Compliance Officer reporting to the board, policy changes. "We will not consider the material weaknesses remediated until the applicable controls have operated for a sufficient period of time."</li>
+      <li><strong>What the filing keeps:</strong> "There have been no changes in our internal control over financial reporting during the third quarter" (the weaknesses were identified after quarter end), and the weaknesses "did not result in a misstatement" of any financial statements.</li>
+      <li><strong>Risk-factor order:</strong> the restated factors open with talent (citing the CEO's resignation and reinstatement), stock-price volatility (closing range $125.53&ndash;$239.24 in FY2027 to date) and material weaknesses; litigation and investigations close the set.</li>
     </ul>
   </div>
 </div>
@@ -2885,24 +3214,28 @@ a:hover { text-decoration: underline; }
   <div class="section-header"><h2>Themes</h2></div>
   <div class="signal-grid">
     <div class="signal-card">
-      <h3>1. Export Controls: From Quantified Exposure to Licenses That Do Not Sell</h3>
-      <p>The arc runs from "approximately 20-25% of Data Center revenue" (FY24 Q3) through annual quantification (19% &rarr; 14%), the AI Diffusion IFR and its rescission, the April 9, 2025 H20 license requirement with its $4.5B charge, conditional foreclosure (FY26 Q1), and actual foreclosure (FY26 Q3). FY27 Q2 shows the licensing route failing twice. The H20 licenses "would have allowed" sales, but the PRC blocked them and the inventory went unsold. The H200 licenses repeat the pattern: PRC restriction, a $0.4B charge, shipments under 1% of Data Center revenue, and a 25% re-import tariff NVIDIA has not passed on to any customer. The 15% revenue-share sentence, carried since FY26 Q2, was deleted without ever being codified.</p>
+      <h3>1. Controls and Candor: The Filing That Withdraws Its Own Assurances</h3>
+      <p>For twelve filings management called disclosure controls effective. FY27 Q3 reverses that and withdraws three earlier conclusions, including PwC's internal-control opinion for FY2026, on material weaknesses in the control environment: a failed "tone at the top," relationships senior management did not report, and hotline reports about a former executive that were never escalated. The CEO resigned for "lack of candor" and was reinstated eleven days later. Part of the stated basis was a White House staff assurance relayed by counsel, while the same filing names DOJ, Commerce and SEC investigations and a grand jury subpoena served in December 2025 that the FY2026 10-K and the Q1 and Q2 10-Qs did not mention. The financial statements are not restated; what changes is how far the reader can rely on what management says around them.</p>
     </div>
     <div class="signal-card">
-      <h3>2. Balance-Sheet Commitment Inflection, Now Debt-Funded</h3>
-      <p>Manufacturing/supply commitments went from $17.1B to $30.8B over six filings, then $50.3B &rarr; $95.2B &rarr; $119B &rarr; $279B over four. The horizon lengthened as they grew: 80% was payable within the fiscal year in FY27 Q1, 33% in FY27 Q2, with $88B due in FY2029. Over the same span cancellability went from "are" to "may be". FY27 Q2 also shows $366B in Note 10 commitments plus $56B of additional commitments and $108.5B of guarantees. For the first time in the series, the spending runs alongside new borrowing: $25B of notes in June 2026, senior notes of $33.5B, and a new debt risk factor. The liquidity-sufficiency sentence has stayed unenumerated since FY26 Q3.</p>
+      <h3>2. Export Controls: From Quantified Exposure to Exit and Self-Review</h3>
+      <p>The arc runs from "approximately 20-25% of Data Center revenue" (FY24 Q3) through the AI Diffusion IFR, the $4.5B H20 charge, conditional and then actual foreclosure (FY26 Q1&ndash;Q3), and H20 and H200 licenses that the PRC blocked (FY27 Q2). FY27 Q3 changes the direction of the risk. China Hopper revenue reached $2.4B, then NVIDIA stopped H200 shipments and is not seeking a successor license. The AI Diffusion replacement took effect with licensing for five Southeast Asian and Latin American countries. The compliance question is now NVIDIA's own: Taiwan deliveries under review with fines "reasonably possible and could be material," diversion reports that "have already" hurt, an unnamed U.S. customer with a restricted parent, and a board investigation of possible export violations. The restated factor drops the foreclosure and "design-out" paragraphs and adds that rule changes "may also be beneficial."</p>
     </div>
     <div class="signal-card">
-      <h3>3. Ecosystem Financing Becomes Credit Support</h3>
-      <p>Through FY27 Q1 the arc was equity. The non-marketable portfolio grew from $1.5B to $42.3B, and NVIDIA disclosed that some investees "may indirectly purchase or use our products in the cloud." In FY27 Q2 NVIDIA takes on its customers' credit risk directly: a $105B cap on guarantees of OpenAI's leases, $36B of AI-cloud capacity backstops, $20B of leases signed for reassignment, payment terms of up to one year, equity stakes in "infrastructure financiers," and $500B+ financing-platform MOUs with optional residual-value support. The stated reason is that these customers "currently lack the ability to secure long-term infrastructure contracts and investment-grade financing capacity." In the same quarter the circularity sentence was deleted and "expect to continue" investing softened to "may continue."</p>
+      <h3>3. Balance-Sheet Commitment Inflection, Now Debt-Funded</h3>
+      <p>Manufacturing/supply commitments went from $17.1B to $30.8B over six filings, then $50.3B &rarr; $95.2B &rarr; $119B &rarr; $279B &rarr; $390B over five, with $203B due in FY2028 alone and $8B prepaid to suppliers. Cancellability went from "are" to "may be" in FY27 Q2 and stayed there. Note 10 commitments total $518B, data-center leases not yet commenced rose to $74B (Q2: $25B, plus $20B signed for third parties), and guarantees reached $118.0B. The borrowing that began in June 2026 ($25B of notes, $33.5B senior notes then outstanding) is still there; the debt risk factor is incorporated by reference rather than restated. The liquidity-sufficiency sentence has stayed unenumerated ("including our future obligations") since FY26 Q3.</p>
     </div>
     <div class="signal-card">
-      <h3>4. Concentration: Revenue Ratchet Breaks, Receivables Ratchet Doesn't</h3>
-      <p>The top direct customer went from 12% (FY24 Q3) to 23% (FY26 Q2), the FY26 10-K dropped the letter labels, and FY27 Q1 reported three customers at 21/17/16%. FY27 Q2 breaks that pattern: only one direct customer reached 10% (16%), the first such quarter since FY24 Q3. Taiwan-headquartered revenue more than doubled in the same quarter, which is consistent with volume shifting to ODM-type direct customers rather than end demand diversifying (an inference). Receivables did not ease: five customers held 70% of a $63.1B AR balance, a series high, on newly extended payment terms. The "AI research and deployment company" sentence has appeared in every filing since FY26 Q1.</p>
+      <h3>4. Ecosystem Financing Becomes Credit Support, and the Credit Is Strained</h3>
+      <p>Through FY27 Q1 the arc was equity: the non-marketable portfolio grew from $1.5B to $42.3B. FY27 Q2 took on customers' credit directly, with a $105B cap on guarantees of OpenAI's leases, $36B of AI-cloud capacity backstops, payment terms of up to a year and $500B+ financing-platform MOUs, because those customers "currently lack ... investment-grade financing capacity." FY27 Q3 shows that gap hurting: neocloud partners "have experienced" capital-raising delays, their $32B of capacity commitments now "take effect only if the neoclouds secure financing," and SB Energy's first phase is "originally scheduled" rather than "expected." Exposure still grew ($9.5B of new power and GPU-systems guarantees), NVIDIA took $1.8B of private-investment impairments, and a Section 11 suit alleges the June 2026 bond documents did not disclose how revenue related to financing commitments.</p>
     </div>
     <div class="signal-card">
-      <h3>5. Reporting Recasts at Peak Visibility</h3>
-      <p>Two re-presentations came at the point of maximum attention to each line. The geography table switched from billing location to headquarters location in FY26 Q3, eliminating the Singapore line one quarter after it peaked at 22% of billings. The market platforms were recast to Data Center (Hyperscale / ACIE) plus Edge Computing in FY27 Q1. FY27 Q2 adds a third kind of change: the restated risk factors. Competition, which led Q1, and the demand-mismatch factor are no longer restated, and commitments/guarantees now lead. That is incorporation by reference, not withdrawal, but it changes what a reader of the quarter sees first. A Hyperscale/ACIE customer reclassification with a prior-period recast also arrived in Q2.</p>
+      <h3>5. Concentration: Revenue Back to Three Customers, Receivables Ease, AR Keeps Rising</h3>
+      <p>The top direct customer went from 12% (FY24 Q3) to 23% (FY26 Q2), and FY27 Q1 reported three customers at 21/17/16%. FY27 Q2's single 16% customer did not last: FY27 Q3 again has three at 14/11/11%, so Q2's break in the ratchet now reads as one quarter, not a trend. Receivables concentration eased from five customers at 70% to two at 35%, but the balance kept rising to $81.0B (DSO 64 days) on the extended payment terms; the arrangements sentence now says "multi-year" agreements where Q2 said "multi-quarter." The "AI research and deployment company" sentence has appeared in every filing since FY26 Q1.</p>
+    </div>
+    <div class="signal-card">
+      <h3>6. Reporting Recasts and Relabels</h3>
+      <p>The geography table switched from billing location to headquarters location in FY26 Q3, one quarter after Singapore peaked at 22% of billings; the market platforms were recast in FY27 Q1. The labels keep moving: "Neocloud builders" (FY26 Q3) became "AI clouds" (FY27 Q1) and in FY27 Q3 "neoclouds" again, with a "Formerly referred to as" footnote; "AI model makers" became "frontier labs." FY27 Q3 also replaces the 10-K's end-customer estimate for Taiwan with top-five-customer shares, and sizes the five newly licensed countries at under 1% of revenue on the headquarters basis. The restated risk factors changed what leads twice in two quarters: commitments and guarantees in Q2, then the CEO, the stock price and the material weaknesses in Q3.</p>
     </div>
   </div>
 </div>
@@ -3058,6 +3391,17 @@ a:hover { text-decoration: underline; }
         <td class="val-neg">$47.9B</td>
         <td>$19.7B</td>
         <td>16.5%</td>
+      </tr>
+      <tr>
+        <td><strong>FY27 Q3</strong></td>
+        <td>$115.8B (+103%)</td>
+        <td>$107.6B (+110%)</td>
+        <td>74.8%</td>
+        <td class="val-neg">$39,724M</td>
+        <td class="val-neg">$390B</td>
+        <td class="val-neg">$61.7B</td>
+        <td class="val-neg">$22.2B (+$150B auth)</td>
+        <td>17.4%</td>
       </tr>
     </tbody>
   </table>
