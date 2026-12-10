@@ -1,0 +1,77 @@
+NVIDIA FY2027 Q3 10-Q (filed late on December 9, 2026, after a Form 12b-25 on December 4; quarter ended
+October 25, 2026)
+Fundamentals answers. Marker = versus the FY2027 Q2 10-Q.
+
+1. Growth and pricing [BETTER]
+   Revenue $115.8B, +103% y/y, +20% q/q (MD&A summary). Data Center $107.6B (+110%): Hyperscale $60.1B
+   (+71%, Q2 +102%), ACIE $47.5B (+195%), "driven by the introduction of our Rubin infrastructure, our
+   fastest architecture ramp ever, standalone Vera CPUs, and the continued growth of Blackwell Ultra".
+   Edge $8.2B (+42%). "With demand continuing to outpace supply" (first demand-over-supply sentence since
+   FY2025 Q3). China Hopper revenue $2.4B (Q2 under 1% of Data Center revenue); H200 shipments to China
+   stopped in November 2026. Customer advances $28.5B for nine months (H1 $15.6B). RPO over one year
+   $3.9B.
+
+2. Margins and unit economics [HELD]
+   Gross margin 74.8% (Q2 75.0%; 73.4% a year ago), "decreased slightly sequentially, reflecting the
+   initial Rubin ramp". Operating margin 66.9% (Q2 66.2%), highest in the window. Opex $9.2B = 7.9% of
+   revenue, +57% y/y on compute infrastructure (+124%) and compensation. Net inventory provisions 0.1
+   point (provisions $794M, releases $633M).
+
+3. Earnings quality [BETTER]
+   Other income, net $1.5B = 1.9% of pre-tax income $79.0B (Q2 10.9%, Q1 22.8%): equity gains $1.8B net
+   of $1.8B impairments on private holdings; warrant marks -$323M, equity forward -$216M. Net income
+   $65.3B below operating income $77.5B. Tax rate 17.4% (16.5%). $107M securities-settlement expense.
+   After quarter end, "one of our non-marketable equity securities had an estimated unrealized gain of
+   $12.7 billion" (16% of Q3 pre-tax income), so Q4 will carry a large mark.
+
+4. Cash conversion [BETTER vs Q2, receivables still worse]
+   Q3 operating cash flow $48.3B vs net income $65.3B (74%); capex $4.4B; FCF $43.8B = 67% (Q2 36%).
+   Receivables $63.1B -> $81.0B (DSO 64; Q1 45, Q2 60), "extended payment terms on large multi-quarter
+   agreements"; the risk factor now says "multi-year agreements". Inventory $39.7B (+26% q/q; raw
+   materials $15.8B). Customer advances in the deferred-revenue balance $264M (Q2 $2.8B).
+
+5. Capital allocation [HELD]
+   Buybacks $22.1B (100M shares) + dividends $6.0B = $28.1B = 64% of FCF; no new borrowing; 3.20% notes
+   due 2026 ($1.0B) repaid. New $150.0B authorization (September 2026), $227.3B remaining. Nine months:
+   FCF about $113.8B vs $74.4B returned. Hugging Face: $11.9B cash plus up to $1.0B retention, "fund the
+   acquisition with cash on hand" (pending approval). Poolside license and hires $6.6B ($4.0B payable
+   through November 2027). Equity investments $114B; commitments $20B, plus $11B after quarter end.
+
+6. Balance sheet and contingent exposure [WORSE]
+   Note 10 commitments $518B: supply and capacity $390B ($203B in FY2028), leases not commenced $74B
+   (third-party lease line folded in), cloud $28B, equity $20B, capex $6B; plus neocloud capacity $32B
+   ("The substantial majority of these commitments have not yet taken effect"). Guarantees $118.0B max:
+   SB Energy $105.0B, neocloud leases $3.5B, new power and GPU-systems guarantees $9.5B; no payments
+   made; $712M escrow. Debt $32.4B; cash and debt securities $53.5B plus $44.2B marketable equity.
+
+7. Concentration [BETTER]
+   Three direct customers 14/11/11% in Q3 (Q2 one at 16%, Q1 21/17/16%); nine months four at
+   13/12/12/11%. Receivables: two customers 18/17% (Q2 five at 70%). New footnotes: top five hold 76% of
+   U.S., 91% of Taiwan and 77% of China revenue; the U.S. row "includes revenue from a non-top-five
+   customer headquartered in the United States with a restricted parent company". Indirect "AI research
+   and deployment company" sentence repeats.
+
+8. Accounting judgments [WORSE]
+   Material weaknesses in internal control; FY2026 ICFR conclusion, PwC's ICFR report and FY2026/Q1/Q2
+   disclosure-control conclusions "should no longer be relied upon"; no misstatement found. Guarantees
+   valued as credit derivatives with Level 3 inputs ($450M asset; Q2 "not significant"). New VIE policy
+   (not primary beneficiary of any). Neocloud commitments presented at the maximum, which "assumes these
+   contingencies are satisfactorily resolved". Poolside: $5.3B goodwill of $6.6B. Relabels: "AI clouds"
+   -> "neoclouds", "AI model makers" -> "frontier labs".
+
+9. Legal, regulatory and governance [WORSE]
+   Disclosure controls "not effective". Board investigation from November 8, 2026 of the CEO's
+   relationship with a former Megaspeed executive, policy breaches and possible export violations; CEO
+   resignation accepted November 11 for "lack of candor", reinstated November 22. SEC, DOJ, Commerce and
+   state investigations; December 2025 grand jury subpoena (first disclosed); congressional testimony.
+   Eight suits filed November 9 to December 8 (three class actions incl. a Section 11 claim on the June
+   2026 notes, five derivative). Taiwan deliveries export review: fines "reasonably possible and could be
+   material". USG clearance compliance review. 2018 class action settled: $107M accrued, first in the
+   series.
+
+10. Guidance and commitments [HELD]
+   Rubin production shipments in Q3 (met, "fastest architecture ramp ever"). FY2027 capex increase met
+   (nine months $8.9B vs FY2026 $6.0B). Dividend $0.25 paid ($6.0B). $500B financing MOUs repeated, still
+   preliminary. SB Energy first phase moved from "expected in" to "originally scheduled for" FY2029. New:
+   no successor H200 license sought; Hugging Face to be funded with cash; remediation plan (Chief
+   Compliance Officer), timing "uncertain".
