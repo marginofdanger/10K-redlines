@@ -1,0 +1,101 @@
+AVGO FY2026 10-K (fiscal year ended November 1, 2026, filed December 16, 2026): FUNDAMENTALS ANSWERS
+Compared with the FY2025 10-K. Figures from the filing text and financials.py.
+Accession 0001730168-26-000094.
+
+1. Growth and pricing: BETTER. Revenue $63,887M -> $106,531M (+67%).
+   Semiconductor $36,858M -> $74,897M (+103%) on "strong demand for our
+   networking solutions, primarily custom AI accelerators and AI networking
+   products" (MD&A Revenue). Software $27,029M -> $31,634M (+17%), with
+   upfront license $7,800M -> $10,803M; excluding it, software grew about 8%
+   (our arithmetic). Implied Q4: semiconductors $26,534M (+140% YoY),
+   software $8,908M. RPO $33.3B -> $186.0B, 35% due within 12 months (25% at
+   Q3 FY2026), including "a long-term contract for custom AI accelerators
+   executed in the fiscal quarter ended May 3, 2026" (Note 3). Price vs
+   volume is not broken out.
+
+2. Margins and unit economics: BETTER. Gross margin 68% -> 69%, "partially
+   offset by a higher mix of semiconductor solutions revenue" (MD&A).
+   Operating income $25,484M -> $54,742M; operating margin 40% -> 51% (about
+   55% in Q4, our arithmetic). Segment operating margins: semiconductor
+   58% -> 61%, software 77% -> 81%. Opex +3% ($17,810M -> $18,271M): R&D +8%
+   on stock compensation, SG&A -3%. The risk factors now say gross margin
+   "may continue to be compressed" and that supply prepayments "have
+   resulted in" lower gross margin.
+
+3. Earnings quality: BETTER. Tax is now an expense: $6,789M (13.0%) against
+   a $397M benefit (-1.7%) that came from statute expirations. Other income
+   includes a $315M gain from reversing the VMware excise tax. Upfront
+   license revenue ($10,803M) is still booked at signing on non-cancellable
+   contracts. Interest expense fell to $3,005M. A new line in other income,
+   "allowances for credit losses on certain commitments," is not sized.
+
+4. Cash conversion: WORSE. OCF $47,239M vs net income $45.47B; FCF $45.28B
+   = 99.6% of net income (116% in FY2025), the first filing in the window
+   below 100%. Receivables $7,145M -> $19,910M "primarily due to higher
+   semiconductor revenue and the timing of collections"; DSO 41 -> 68 days on
+   annual revenue, about 51 days on Q4 revenue vs 42 at Q3 (our arithmetic).
+   Factoring fell from $7,401M to $6,042M. Inventory $2,270M -> $5,733M;
+   accounts payable $1,560M -> $6,243M; other current assets $5,980M ->
+   $12,781M, including "prepayments with certain suppliers to secure
+   capacity." SBC $8.33B = 17.6% of OCF (27.5%).
+
+5. Capital allocation: HELD. Dividends $12,390M ($2.60 per share, +10%);
+   buybacks $8,450M ($2,450M); net debt payments $8,306M; capex $1,960M
+   ($623M); one $435M acquisition. Dividends plus buybacks = 46% of FCF, all
+   cash-funded. December 2026: dividend $0.72 per quarter (from $0.65) and a
+   new $20B buyback authorization through December 31, 2027. The risk
+   factors drop "Our Board of Directors has adopted a dividend policy."
+   Capital is also now committed to customers (question 6).
+
+6. Balance sheet and contingent exposure: WORSE on contingent, BETTER on
+   debt. Aggregate indebtedness $67,120M -> $58,827M; no short-term debt;
+   cash $28,624M (net debt about $30.2B). Note 14 adds: RVGs to lenders of an
+   unconsolidated SPE (a VIE), capped at $43B, est. $40B peak in Q2 FY2028,
+   72.5% loss formula; a $1.5B loan facility to that SPE; $5.5B of swap
+   credit-default guarantees (Level 3); the existing-entity RVGs (Q3's
+   "Backstop") capped at $29B, $1.5B at year end, est. $28B peak by Q3
+   FY2027; a $15.7B secured delayed-draw term loan commitment to a customer
+   (none drawn); $42B of possible convertible notes from the SPE's lessee.
+   Stated maximums excluding the notes total $94.7B, 1.7x operating income
+   (our arithmetic). Purchase commitments $132M -> $130,471M ($96,499M in
+   fiscal 2028), now excluding "fixed quantity commitments with prices to be
+   negotiated." A $394M data center lease starts in fiscal 2029. Liquidity
+   needs add "(viii) contingent and non-contingent vendor financing
+   arrangements." The indebtedness factor drops "substantial."
+
+7. Concentration: WORSE. One distributor 32% -> 49% of revenue; top five end
+   customers ~40% -> ~50%, "the entity composition of which varied between
+   periods" (MD&A). The total distributor share (48% in FY2025, 56% for Q1-Q3
+   FY2026) is no longer stated. Shipments: Taiwan 10% -> 24%, Singapore
+   17% -> 21%, China 17% -> 14%. More than three-quarters of materials from
+   five suppliers; TSMC's wafer share becomes "the vast majority" (was
+   "approximately 95%"). Financing counterparties are unnamed ("a customer,"
+   "an SPE").
+
+8. Accounting judgments: WORSE. Two new judgment-heavy policies: financial
+   guarantees (a stand-ready liability at fair value plus an expected credit
+   loss "based on the probability of lease default by the lessee and an
+   estimate of the value of the underlying AI rack assets") and VIEs (not the
+   primary beneficiary, so the SPE is not consolidated). Neither is listed
+   among critical accounting estimates (revenue recognition, business
+   combinations, goodwill, income taxes). RPO now excludes "contracts which
+   may be terminated for convenience"; "our customers generally do not
+   exercise those rights" is deleted.
+
+9. Legal, regulatory and governance: HELD. No accrued loss contingencies;
+   the VMware backlog class action (settled March 2025) drops out. Korea,
+   Japan and EU inquiries carried forward. "We may be involved in legal
+   proceedings" becomes "We are regularly involved in legal proceedings."
+   New CFO (Amie Thuener, from Alphabet) since June 2026. No financing
+   counterparty, partner or lessee is named; Q2 FY2026 had named Apollo.
+
+10. Guidance and commitments: FY2025 10-K items. Capex higher in FY2026:
+   met ($1,960M vs $623M). Global minimum tax to "materially increase" the
+   FY2026 rate: met (13.0% vs -1.7%; $3,358M payable; Singapore's tax
+   "largely eliminated the benefit from the tax incentive"). 35% of RPO
+   within 12 months: held at 35%, now of $186.0B. $0.65 quarterly dividend:
+   beaten ($0.72). $10B buyback through Dec 2026: $8,450M used in FY2026,
+   $10.1B remaining at year end, replaced by a new $20B program. New in this
+   filing: capex higher in fiscal 2027; RVG exposure peaks of $28B (Q3
+   FY2027) and $40B (Q2 FY2028); the minimum tax "may further materially
+   increase" the rate.
