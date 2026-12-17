@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-16T02:24Z",
+ "checked": "2026-12-17T02:10Z",
  "companies": {
   "META": {
    "fye_month": 12,
@@ -340,6 +340,13 @@
    "fye_month": 10,
    "filings": [
     {
+     "form": "10-K",
+     "label": "fy2026",
+     "period": "2026-11-01",
+     "filed": "2026-12-16",
+     "index": "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000094/0001730168-26-000094-index.htm"
+    },
+    {
      "form": "10-Q",
      "label": "fy2026q3",
      "period": "2026-08-02",
@@ -387,20 +394,13 @@
      "period": "2025-02-02",
      "filed": "2025-03-12",
      "index": "https://www.sec.gov/Archives/edgar/data/1730168/000173016825000021/0001730168-25-000021-index.htm"
-    },
-    {
-     "form": "10-K",
-     "label": "fy2024",
-     "period": "2024-11-03",
-     "filed": "2024-12-20",
-     "index": "https://www.sec.gov/Archives/edgar/data/1730168/000173016824000139/0001730168-24-000139-index.htm"
     }
    ],
    "next": {
-    "form": "10-K",
-    "label": "fy2026",
-    "period": "2026-11-01",
-    "expected": "2026-12-17"
+    "form": "10-Q",
+    "label": "fy2027q1",
+    "period": "2027-01-31",
+    "expected": "2027-03-10"
    }
   },
   "TSM": {
